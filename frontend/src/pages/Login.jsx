@@ -55,7 +55,7 @@ function Login() {
     <div style={s.pagina}>
       <div style={s.caja}>
 
-        {/* Logo */}
+        {/* Logoo */}
         <div style={s.logoWrap}>
           <svg width="48" height="48" viewBox="0 0 100 100" fill="none">
             <defs>
