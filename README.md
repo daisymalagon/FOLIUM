@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+HEAD
 # 🍃 Folium
 ### Sistema de Gestión Documental Web
 
@@ -206,7 +206,7 @@ Allí encontrarás la documentación interactiva de todos los endpoints de la AP
 
 Desarrollado por **Daisy Malagon**
 Repositorio: https://github.com/daisymalagon/FOLIUM
-=======
+
 # FOLIUM
 
 El desarrollo de un Sistema de Gestión Documental Web surge de la necesidad real que
@@ -235,4 +235,4 @@ Finalmente, aspira a generar un cambio cultural en la manera en que la organizac
 gestiona su información, pasando de prácticas realizadas de manera física y dispersas, a
 procesos estructurados, trazables y sostenibles que respondan a las exigencias del entorno
 digital actual.
->>>>>>> cbadc2200b507a0705fec9efe39da319abfeadb9
+ cbadc2200b507a0705fec9efe39da319abfeadb9
